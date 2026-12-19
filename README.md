@@ -2,6 +2,18 @@
     <h1>Oblivion Desktop</h1>
 </div>
 
+> [!IMPORTANT]
+> **Oblivion Desktop is no longer maintained.**
+>
+> This repository has been archived and no further updates, bug fixes, or new releases will be provided.
+>
+> **Looking for the latest version?**
+>
+> We recommend switching to **[Defyx VPN](https://github.com/UnboundTechCo/defyxVPN)**, our actively maintained, free and open-source VPN application for Windows, Linux, macOS, Android, and iOS.
+>
+> - **[Download the latest version](https://defyxvpn.com/download)**
+> - **[Visit the Defyx GitHub repository](https://github.com/UnboundTechCo/defyxVPN)**
+
 <div align="center">
     <p>
         <a href="README-fa.md">
