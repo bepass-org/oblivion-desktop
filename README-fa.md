@@ -2,6 +2,18 @@
     <h1>Oblivion Desktop</h1>
 </div>
 
+> [!IMPORTANT]
+> **توسعه و انتشار آپدیت‌های Oblivion Desktop متوقف شده است.**
+>
+> این مخزن آرشیو شده و از این پس هیچ آپدیت، رفع باگ یا نسخه جدیدی برای آن منتشر نخواهد شد.
+>
+> **دنبال آخرین نسخه هستید؟**
+>
+> پیشنهاد می‌کنیم از **[Defyx VPN](https://github.com/UnboundTechCo/defyxVPN)** استفاده کنید؛ فیلترشکن رایگان و متن‌بازی که به‌صورت فعال توسعه داده می‌شود و برای ویندوز، لینوکس، مک، اندروید و iOS در دسترس است.
+>
+> - **[دریافت آخرین نسخه دیفیکس](https://defyxvpn.com/download)**
+> - **[مشاهده مخزن دیفیکس در گیت‌هاب](https://github.com/UnboundTechCo/defyxVPN)**
+
 <div align="center">
     <p>
         <a href="README.md">
